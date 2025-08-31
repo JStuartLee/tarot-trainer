@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tarot Learning App</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+  <!-- Header with Sismo -->
+  <header>
+       <div id="headerWrapper">
+  <img src="images/sismo.png" alt="Sismo Left" class="sismoMascot">
+  <h1>Tarot Training with Sismo</h1>
+  <img src="images/sismo.png" alt="Sismo Right" class="sismoMascot">
+</div>
+  </header>
+
+  <!-- Navigation -->
+  <nav>
+    <button onclick="showSection('learn')">Learn the Cards</button>
+    <button onclick="showSection('practice')">3-Card Practice</button>
+    <button onclick="showSection('spreads')">Spreads</button>
+  </nav>
+
+  <!-- Section 1: Learn -->
+  <section id="learn">
+    <h2>Learn the Cards</h2>
+    <button onclick="cardOfTheDay()">Draw Card of the Day</button>
+    <div id="dailyCard" style="margin-top:20px;"></div>
+
+
+    <h3>Full Deck</h3>
+    <div id="deck" class="deck-grid"></div>
+  </section>
+
+  <!-- Section 2: Practice -->
+  <section id="practice" style="display:none;">
+    <h2>3-Card Practice</h2>
+    <button onclick="drawPracticeCards()">Pull 3 Cards</button>
+    <div id="practiceContainer" style="margin-top:20px;"></div>
+  </section>
+
+  <!-- Section 3: Spreads -->
+  <section id="spreads" style="display:none;">
+    <h2>Tarot Spreads</h2>
+    <p>Pick a spread and see what Sismo reveals!</p>
+    <label for="spreadType">Choose Spread:</label>
+    <select id="spreadType" onchange="drawSpread()">
+      <option value="">--Select--</option>
+      <option value="love">Love / Relationship</option>
+      <option value="career">Career</option>
+      <option value="dreams">Dream / Intuition</option>
+    </select>
+    <div id="spreadContainer" style="display:flex; gap:15px; flex-wrap:wrap; margin-top:20px;"></div>
+  </section>
+
+  <!-- Fun footer -->
+  <footer style="margin-top:40px; font-size:12px; color:#ccc;">
+    <p>🐾 Sismo approves your Tarot adventures! 🐾</p>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="js/tarot.js"></script>
+  <script src="js/training.js"></script>
+
+</body>
+</html>

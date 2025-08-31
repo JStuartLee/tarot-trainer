@@ -1,0 +1,218 @@
+/* ===== General Page Styles ===== */
+body {
+  font-family: "Arial Rounded MT Bold", Arial, sans-serif;
+  background: linear-gradient(180deg, #1b1b2f 0%, #2c2c4c 100%);
+  color: #fdf6e3;
+  text-align: center;
+  margin: 0;
+  padding: 15px;
+}
+
+h1, h2, h3 {
+  color: #ffe4b5;
+  text-shadow: 1px 1px 4px #000;
+}
+
+/* ===== Header / Sismo Branding ===== */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+header img {
+  width: 50px;
+  border-radius: 50%;
+  border: 2px solid #ffe4b5;
+}
+
+/* ===== Navigation Buttons ===== */
+nav {
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+nav button {
+  background-color: #444;
+  color: #fff;
+  border: none;
+  padding: 12px 20px;
+  border-radius: 12px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+nav button:hover {
+  background-color: #666;
+  transform: scale(1.05);
+}
+
+/* ===== Deck Grid ===== */
+.deck-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(120px, 1fr));
+  gap: 15px;
+  justify-items: center;
+  margin-top: 20px;
+  padding-bottom: 30px;
+}
+
+/* ===== Card Styles ===== */
+.card, .practice-card, .spread-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  background: #2b2b4b;
+  padding: 10px;
+  border-radius: 15px;
+  box-shadow: 0 6px 15px rgba(0,0,0,0.5);
+  transition: transform 0.3s, box-shadow 0.3s;
+  cursor: pointer;
+}
+
+.card:hover, .practice-card:hover, .spread-card:hover {
+  transform: translateY(-5px) rotate(1deg);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.6);
+}
+
+.card img, .practice-card img, .spread-card img {
+  width: 120px;
+  border-radius: 12px;
+  transition: transform 0.5s;
+}
+
+.card img.reversed, .practice-card img.reversed, .spread-card img.reversed {
+  transform: rotate(180deg);
+}
+
+.card h3, .practice-card h3, .spread-card h4 {
+  font-size: 14px;
+  margin: 5px 0 3px 0;
+}
+
+.meaning, .spread-card p {
+  font-size: 12px;
+  margin-top: 5px;
+  color: #fffae6;
+}
+
+/* ===== Buttons & Inputs ===== */
+button {
+  padding: 10px 18px;
+  margin-top: 10px;
+  background-color: #444;
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+button:hover {
+  background-color: #666;
+}
+
+input {
+  padding: 6px 12px;
+  border-radius: 10px;
+  border: none;
+  margin-right: 5px;
+}
+
+/* ===== Practice & Spread Containers ===== */
+#practiceContainer, #spreadContainer, #dailyCard {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 20px;
+}
+
+/* ===== Paw Print Easter Eggs ===== */
+body::after {
+  content: "🐾";
+  font-size: 50px;
+  opacity: 0.05;
+  position: fixed;
+  bottom: 10px;
+  right: 10px;
+  pointer-events: none;
+}
+
+/* === Sismo Tarot Card === */
+#sismoCard {
+  width: 180px;
+  padding: 15px;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #2b2b4b, #1b1b2f);
+  border: 3px solid #ffe4b5; /* golden frame */
+  box-shadow: 0 6px 20px rgba(0,0,0,0.6), 0 0 20px rgba(255, 228, 181, 0.5);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin: 20px auto;
+  text-align: center;
+  font-family: 'Georgia', serif;
+}
+
+#sismoCard img {
+  width: 100%;
+  border-radius: 8px;
+  margin-bottom: 10px;
+}
+
+#sismoCard h3 {
+  color: #ffe4b5;
+  font-size: 18px;
+  margin: 5px 0;
+}
+
+#sismoCard p {
+  font-size: 12px;
+  color: #ddd;
+  margin: 0;
+}
+
+#sismoCard:hover {
+  transform: scale(1.05) rotate(1deg);
+  transition: 0.3s;
+}
+
+/* === Header with Sismo mascots === */
+#headerWrapper {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 15px;
+  margin-bottom: 20px;
+}
+
+#headerWrapper h1 {
+  font-size: 28px;
+  color: #ffe4b5;
+  text-shadow: 0 0 8px rgba(255, 228, 181, 0.7);
+  margin: 0;
+}
+
+/* Sismo mascot cards by the header */
+.sismoMascot {
+  width: 60px;
+  height: auto;
+  border: 3px solid #ffe4b5;
+  border-radius: 10px;
+  background: linear-gradient(145deg, #2b2b4b, #1b1b2f);
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5), 0 0 15px rgba(255, 228, 181, 0.5);
+  transition: transform 0.3s ease;
+  cursor: pointer;
+}
+
+.sismoMascot:hover {
+  transform: rotate(5deg) scale(1.1);
+}
+
